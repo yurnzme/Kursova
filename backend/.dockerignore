@@ -1,0 +1,17 @@
+﻿__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.env
+*.log
+.git
+.gitignore
+.vscode
+.idea
+*.md
+Dockerfile
+docker-compose.yml
+alembic/versions/*.pyc
